@@ -1,7 +1,356 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Створи свій напій у 3D: 14 налаштувань, видиме приготування, точна ціна та посилання на рецепт."><title>Конструктор напою — КаваLab</title><meta name="theme-color" content="#f7f2e9"><meta property="og:title" content="Конструктор напою — КаваLab"><meta property="og:description" content="Створи свій напій у 3D: 14 налаштувань, видиме приготування, точна ціна та посилання на рецепт."><meta property="og:type" content="website"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><script src="js/theme-init.js"></script><link rel="stylesheet" href="css/tailwind.css"><link rel="stylesheet" href="css/site.css?v=20261216-hub4"><script type="module" src="js/app.js?v=20261216-hub4"></script><link rel="canonical" href="https://kavalab-chapaliuk-rgr.vercel.app/constructor.html"><meta property="og:url" content="https://kavalab-chapaliuk-rgr.vercel.app/constructor.html"><meta property="og:site_name" content="КаваLab"><meta property="og:locale" content="uk_UA"><meta property="og:image" content="https://kavalab-chapaliuk-rgr.vercel.app/assets/og-coffee.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="Лате в прозорому стакані, КаваLab"><meta name="twitter:card" content="summary_large_image"></head><body class="bg-cream text-espresso dark:bg-stone-950 dark:text-stone-100"><a class="skip" href="#main">Перейти до вмісту</a><header class="site-header"><a class="brand" href="index.html" aria-label="КаваLab — головна"><span class="brand-mark" aria-hidden="true">k.</span>кава<span class="brand-light">lab</span></a><nav aria-label="Основна навігація"><a href="menu.html">Меню</a><a href="constructor.html" aria-current="page">Конструктор</a><a href="finder.html">Підібрати</a><a href="my-coffee.html">Моя кава</a><a href="about.html">Про нас</a><a href="contacts.html">Контакти</a></nav><div class="header-actions"><button class="theme-toggle" data-theme aria-label="Увімкнути темну тему">◐</button><a class="button small" href="constructor.html" aria-current="page">Моя кава <span aria-hidden="true">↗</span></a><a class="hub-cart" data-cart-link href="my-coffee.html#cart" aria-label="Кошик"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M3 4h2l2.5 11h10l3-8H6M9 20h.01M17 20h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-cart-count>0</span></a><button class="mobile-toggle" data-nav aria-label="Відкрити меню" aria-expanded="false">☰</button></div></header><main id="main"><section class="page-heading wrap compact"><p class="eyebrow">ТВОЯ КАВОВА ЛАБОРАТОРІЯ</p><h1>Додай трохи <em>себе.</em></h1><p class="lead">Обирай інгредієнти й дивись, як змінюється твій напій.</p></section><section class="builder wrap" data-builder><div class="drink-preview"><div class="preview-tag">ТВОЯ ФОРМУЛА</div><div class="cup-studio"><canvas class="real-cup" width="600" height="760" role="img" aria-label="Прозорий скляний стакан: послідовне наливання кави, молока та сиропу, пінка й лід">Ваш браузер не підтримує Canvas. Склад і ціна напою наведені поруч.</canvas><span class="studio-label">Потягни, щоб повернути · 3D</span></div><p class="brew-status" data-brew-status role="status" aria-live="polite">Готуємо інгредієнти…</p><div class="brew-actions"><button class="brew-replay" type="button" data-replay>↻ Приготувати ще раз</button><button class="brew-pause" type="button" data-pause disabled>Пауза</button></div><div class="preview-caption"><b data-volume-label>350 мл</b><span data-recipe-label>Кава з молоком</span></div><p class="fine-print">Обертай стакан мишкою або пальцем. Зміни рецепт, щоб побачити нове приготування.</p></div><form class="builder-form" novalidate>
-<fieldset><legend><span>01</span> Стакан і подача</legend><div class="form-grid"><label>Розмір стакана<select name="volume"><option value="200">Міні · 200 мл</option><option value="250">Малий · 250 мл</option><option value="350" selected>Середній · 350 мл · +15 ₴</option><option value="450">Великий · 450 мл · +25 ₴</option><option value="550">Максі · 550 мл · +35 ₴</option></select></label><label>Температура<select name="temperature"><option value="warm">Теплий</option><option value="hot" selected>Гарячий</option><option value="iced">Холодний</option></select></label><label>Кількість льоду<select name="iceLevel"><option value="none" selected>Без льоду</option><option value="light">Трохи · 15%</option><option value="standard">Звичайно · 25%</option><option value="extra">Багато · 35%</option></select></label></div><p class="field-hint">Лід доступний у холодних напоях і займає частину об’єму стакана.</p></fieldset>
-<fieldset><legend><span>02</span> Основа та характер</legend><div class="form-grid"><label>Основа<select name="base"><option value="coffee" selected>Еспресо · 45 ₴</option><option value="decaf">Декаф · 55 ₴</option><option value="matcha">Матча · 55 ₴</option><option value="cocoa">Какао · 40 ₴</option><option value="coldbrew">Колд-брю · 60 ₴</option><option value="chai">Чай масала · 50 ₴</option></select></label><label>Порції основи<select name="shots"><option value="1" selected>Одна</option><option value="2">Дві · +15 ₴</option><option value="3">Три · +30 ₴</option><option value="4">Чотири · +45 ₴</option></select></label><label>Обсмаження кави<select name="roast"><option value="light">Світле</option><option value="medium" selected>Середнє</option><option value="dark">Темне</option></select></label><label>Молоко або вершки<select name="milk"><option value="none">Без молока</option><option value="dairy" selected>Класичне 3,2% · +15 ₴</option><option value="lactosefree">Безлактозне · +20 ₴</option><option value="oat">Вівсяне · +25 ₴</option><option value="almond">Мигдалеве · +30 ₴</option><option value="coconut">Кокосове · +30 ₴</option><option value="soy">Соєве · +25 ₴</option><option value="cream">Вершки 10% · +30 ₴</option></select></label></div><p class="field-hint">Обсмаження доступне для еспресо, декафу та колд-брю. Додаткові порції змінюють міцність і ціну.</p></fieldset>
-<fieldset><legend><span>03</span> Смак і солодкість</legend><div class="form-grid"><label>Сироп<select name="syrup"><option value="none" selected>Без сиропу</option><option value="vanilla">Ваніль · +10 ₴</option><option value="caramel">Карамель · +12 ₴</option><option value="saltedcaramel">Солона карамель · +15 ₴</option><option value="chocolate">Шоколад · +15 ₴</option><option value="raspberry">Малина · +15 ₴</option><option value="hazelnut">Лісовий горіх · +15 ₴</option><option value="coconut">Кокос · +12 ₴</option><option value="maple">Кленовий · +18 ₴</option><option value="lavender">Лаванда · +18 ₴</option><option value="mint">М’ята · +12 ₴</option><option value="pumpkin">Гарбуз і спеції · +18 ₴</option><option value="orange">Апельсин · +15 ₴</option></select></label><label>Порція сиропу<select name="syrupDose"><option value="light">Трохи · 8 мл</option><option value="normal" selected>Звичайно · 15 мл</option><option value="double">Подвійна · 30 мл</option></select></label><label>Підсолоджувач за порцію<select name="sweetener"><option value="sugar" selected>Цукор</option><option value="honey">Мед · +7 ₴</option><option value="stevia">Стевія · +3 ₴</option><option value="maple">Кленовий сироп · +8 ₴</option></select></label><label>Кількість підсолоджувача<select name="sugar"><option value="0" selected>Без підсолоджувача</option><option value="1">1 порц.</option><option value="2">2 порц.</option><option value="3">3 порц.</option><option value="4">4 порц.</option></select></label></div><p class="field-hint">Для сиропу вказано ціну звичайної порції. Підсумок враховує обрану кількість.</p></fieldset>
-<fieldset><legend><span>04</span> Пінка та фінальний штрих</legend><label class="check-row"><input type="checkbox" name="foam" checked> Додати молочну пінку</label><div class="form-grid foam-options"><label>Шар пінки<select name="foamThickness"><option value="thin">Тонка · 15 мл · +5 ₴</option><option value="normal" selected>Звичайна · 30 мл · +10 ₴</option><option value="thick">Густа · 50 мл · +15 ₴</option></select></label><label>Топінг<select name="topping"><option value="none" selected>Без топінгу</option><option value="cinnamon">Кориця · +5 ₴</option><option value="cocoa">Какао-пудра · +5 ₴</option><option value="chocolate">Шоколадна крихта · +12 ₴</option><option value="coconut">Кокосова стружка · +10 ₴</option><option value="cookie">Крихта печива · +15 ₴</option><option value="whipped">Збиті вершки · +20 ₴</option><option value="marshmallow">Маршмелоу · +18 ₴</option></select></label></div><p class="field-hint">Вершки, печиво й маршмелоу теж займають частину об’єму. Пінка потребує молока.</p></fieldset>
-<p class="form-error" data-builder-error role="alert"></p><div class="price-summary"><div class="price-heading"><span>Твій напій</span><output data-price aria-live="polite">—</output></div><dl data-price-lines></dl><p data-composition></p></div>
-<div class="form-actions"><button type="submit" class="button">Зберегти рецепт ♡</button><button type="reset" class="button secondary">Скинути</button></div><p class="fine-print">Об’єм включає інгредієнти, пінку, об’ємні топінги та лід. Без молока решта об’єму — вода. Це навчальний конструктор, не реальне замовлення.</p><p data-save-status role="status"></p></form></section><section class="wrap section saved-section"><div class="section-heading"><div><p class="eyebrow">ДОБРІ ІДЕЇ НЕ ГУБЛЯТЬСЯ</p><h2>Збережені рецепти</h2></div></div><div class="saved-grid" data-saved><p>Тут з’являться твої кавові формули.</p></div></section></main><footer class="site-footer"><div class="footer-grid"><a class="brand" href="index.html"><span class="brand-mark">k.</span>кава<span class="brand-light">lab</span></a><p>Твій ритм.<br>Твоя маленька кавова формула.</p><nav aria-label="Навігація в підвалі"><a href="menu.html">Меню</a><a href="constructor.html">Конструктор</a><a href="about.html">Про кав’ярню</a><a href="contacts.html">Контакти</a><a href="finder.html">Підбір напою</a><a href="my-coffee.html">Моя кава</a></nav></div><div class="footer-bottom"><span>© 2026 КаваLab</span><span>Навчальний концепт кав’ярні. Ціни демонстраційні, реальні замовлення не приймаються.</span></div></footer><dialog id="notice"><h2>Готово</h2><p data-notice></p><button class="button" data-close>Зрозуміло</button></dialog></body></html>
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Створи свій напій у 3D: 14 налаштувань, видиме приготування, точна ціна та посилання на рецепт."
+    />
+    <title>Конструктор напою — КаваLab</title>
+    <meta name="theme-color" content="#f7f2e9" />
+    <meta property="og:title" content="Конструктор напою — КаваLab" />
+    <meta
+      property="og:description"
+      content="Створи свій напій у 3D: 14 налаштувань, видиме приготування, точна ціна та посилання на рецепт."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/site.css?v=20261216-hub4" />
+    <script type="module" src="js/app.js?v=20261216-hub4"></script>
+    <link
+      rel="canonical"
+      href="https://kavalab-chapaliuk-rgr.vercel.app/constructor.html"
+    />
+    <meta
+      property="og:url"
+      content="https://kavalab-chapaliuk-rgr.vercel.app/constructor.html"
+    />
+    <meta property="og:site_name" content="КаваLab" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta
+      property="og:image"
+      content="https://kavalab-chapaliuk-rgr.vercel.app/assets/og-coffee.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Лате в прозорому стакані, КаваLab" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="bg-cream text-espresso dark:bg-stone-950 dark:text-stone-100">
+    <a class="skip" href="#main">Перейти до вмісту</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="КаваLab — головна"
+        ><span class="brand-mark" aria-hidden="true">k.</span>кава<span
+          class="brand-light"
+          >lab</span
+        ></a
+      >
+      <nav aria-label="Основна навігація">
+        <a href="menu.html">Меню</a
+        ><a href="constructor.html" aria-current="page">Конструктор</a
+        ><a href="finder.html">Підібрати</a><a href="my-coffee.html">Моя кава</a
+        ><a href="about.html">Про нас</a><a href="contacts.html">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="theme-toggle"
+          data-theme
+          aria-label="Увімкнути темну тему"
+        >
+          ◐</button
+        ><a class="button small" href="constructor.html" aria-current="page"
+          >Моя кава <span aria-hidden="true">↗</span></a
+        ><a
+          class="hub-cart"
+          data-cart-link
+          href="my-coffee.html#cart"
+          aria-label="Кошик"
+          ><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+            <path
+              d="M3 4h2l2.5 11h10l3-8H6M9 20h.01M17 20h.01"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+          ><span data-cart-count>0</span></a
+        ><button
+          class="mobile-toggle"
+          data-nav
+          aria-label="Відкрити меню"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-heading wrap compact">
+        <p class="eyebrow">ТВОЯ КАВОВА ЛАБОРАТОРІЯ</p>
+        <h1>Додай трохи <em>себе.</em></h1>
+        <p class="lead">
+          Обирай інгредієнти й дивись, як змінюється твій напій.
+        </p>
+      </section>
+      <section class="builder wrap" data-builder>
+        <div class="drink-preview">
+          <div class="preview-tag">ТВОЯ ФОРМУЛА</div>
+          <div class="cup-studio">
+            <canvas
+              class="real-cup"
+              width="600"
+              height="760"
+              role="img"
+              aria-label="Прозорий скляний стакан: послідовне наливання кави, молока та сиропу, пінка й лід"
+              >Ваш браузер не підтримує Canvas. Склад і ціна напою наведені
+              поруч.</canvas
+            ><span class="studio-label">Потягни, щоб повернути · 3D</span>
+          </div>
+          <p
+            class="brew-status"
+            data-brew-status
+            role="status"
+            aria-live="polite"
+          >
+            Готуємо інгредієнти…
+          </p>
+          <div class="brew-actions">
+            <button class="brew-replay" type="button" data-replay>
+              ↻ Приготувати ще раз</button
+            ><button class="brew-pause" type="button" data-pause disabled>
+              Пауза
+            </button>
+          </div>
+          <div class="preview-caption">
+            <b data-volume-label>350 мл</b
+            ><span data-recipe-label>Кава з молоком</span>
+          </div>
+          <p class="fine-print">
+            Обертай стакан мишкою або пальцем. Зміни рецепт, щоб побачити нове
+            приготування.
+          </p>
+        </div>
+        <form class="builder-form" novalidate>
+          <fieldset>
+            <legend><span>01</span> Стакан і подача</legend>
+            <div class="form-grid">
+              <label
+                >Розмір стакана<select name="volume">
+                  <option value="200">Міні · 200 мл</option>
+                  <option value="250">Малий · 250 мл</option>
+                  <option value="350" selected>
+                    Середній · 350 мл · +15 ₴
+                  </option>
+                  <option value="450">Великий · 450 мл · +25 ₴</option>
+                  <option value="550">Максі · 550 мл · +35 ₴</option>
+                </select></label
+              ><label
+                >Температура<select name="temperature">
+                  <option value="warm">Теплий</option>
+                  <option value="hot" selected>Гарячий</option>
+                  <option value="iced">Холодний</option>
+                </select></label
+              ><label
+                >Кількість льоду<select name="iceLevel">
+                  <option value="none" selected>Без льоду</option>
+                  <option value="light">Трохи · 15%</option>
+                  <option value="standard">Звичайно · 25%</option>
+                  <option value="extra">Багато · 35%</option>
+                </select></label
+              >
+            </div>
+            <p class="field-hint">
+              Лід доступний у холодних напоях і займає частину об’єму стакана.
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend><span>02</span> Основа та характер</legend>
+            <div class="form-grid">
+              <label
+                >Основа<select name="base">
+                  <option value="coffee" selected>Еспресо · 45 ₴</option>
+                  <option value="decaf">Декаф · 55 ₴</option>
+                  <option value="matcha">Матча · 55 ₴</option>
+                  <option value="cocoa">Какао · 40 ₴</option>
+                  <option value="coldbrew">Колд-брю · 60 ₴</option>
+                  <option value="chai">Чай масала · 50 ₴</option>
+                </select></label
+              ><label
+                >Порції основи<select name="shots">
+                  <option value="1" selected>Одна</option>
+                  <option value="2">Дві · +15 ₴</option>
+                  <option value="3">Три · +30 ₴</option>
+                  <option value="4">Чотири · +45 ₴</option>
+                </select></label
+              ><label
+                >Обсмаження кави<select name="roast">
+                  <option value="light">Світле</option>
+                  <option value="medium" selected>Середнє</option>
+                  <option value="dark">Темне</option>
+                </select></label
+              ><label
+                >Молоко або вершки<select name="milk">
+                  <option value="none">Без молока</option>
+                  <option value="dairy" selected>Класичне 3,2% · +15 ₴</option>
+                  <option value="lactosefree">Безлактозне · +20 ₴</option>
+                  <option value="oat">Вівсяне · +25 ₴</option>
+                  <option value="almond">Мигдалеве · +30 ₴</option>
+                  <option value="coconut">Кокосове · +30 ₴</option>
+                  <option value="soy">Соєве · +25 ₴</option>
+                  <option value="cream">Вершки 10% · +30 ₴</option>
+                </select></label
+              >
+            </div>
+            <p class="field-hint">
+              Обсмаження доступне для еспресо, декафу та колд-брю. Додаткові
+              порції змінюють міцність і ціну.
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span> Смак і солодкість</legend>
+            <div class="form-grid">
+              <label
+                >Сироп<select name="syrup">
+                  <option value="none" selected>Без сиропу</option>
+                  <option value="vanilla">Ваніль · +10 ₴</option>
+                  <option value="caramel">Карамель · +12 ₴</option>
+                  <option value="saltedcaramel">Солона карамель · +15 ₴</option>
+                  <option value="chocolate">Шоколад · +15 ₴</option>
+                  <option value="raspberry">Малина · +15 ₴</option>
+                  <option value="hazelnut">Лісовий горіх · +15 ₴</option>
+                  <option value="coconut">Кокос · +12 ₴</option>
+                  <option value="maple">Кленовий · +18 ₴</option>
+                  <option value="lavender">Лаванда · +18 ₴</option>
+                  <option value="mint">М’ята · +12 ₴</option>
+                  <option value="pumpkin">Гарбуз і спеції · +18 ₴</option>
+                  <option value="orange">Апельсин · +15 ₴</option>
+                </select></label
+              ><label
+                >Порція сиропу<select name="syrupDose">
+                  <option value="light">Трохи · 8 мл</option>
+                  <option value="normal" selected>Звичайно · 15 мл</option>
+                  <option value="double">Подвійна · 30 мл</option>
+                </select></label
+              ><label
+                >Підсолоджувач за порцію<select name="sweetener">
+                  <option value="sugar" selected>Цукор</option>
+                  <option value="honey">Мед · +7 ₴</option>
+                  <option value="stevia">Стевія · +3 ₴</option>
+                  <option value="maple">Кленовий сироп · +8 ₴</option>
+                </select></label
+              ><label
+                >Кількість підсолоджувача<select name="sugar">
+                  <option value="0" selected>Без підсолоджувача</option>
+                  <option value="1">1 порц.</option>
+                  <option value="2">2 порц.</option>
+                  <option value="3">3 порц.</option>
+                  <option value="4">4 порц.</option>
+                </select></label
+              >
+            </div>
+            <p class="field-hint">
+              Для сиропу вказано ціну звичайної порції. Підсумок враховує обрану
+              кількість.
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend><span>04</span> Пінка та фінальний штрих</legend>
+            <label class="check-row"
+              ><input type="checkbox" name="foam" checked /> Додати молочну
+              пінку</label
+            >
+            <div class="form-grid foam-options">
+              <label
+                >Шар пінки<select name="foamThickness">
+                  <option value="thin">Тонка · 15 мл · +5 ₴</option>
+                  <option value="normal" selected>
+                    Звичайна · 30 мл · +10 ₴
+                  </option>
+                  <option value="thick">Густа · 50 мл · +15 ₴</option>
+                </select></label
+              ><label
+                >Топінг<select name="topping">
+                  <option value="none" selected>Без топінгу</option>
+                  <option value="cinnamon">Кориця · +5 ₴</option>
+                  <option value="cocoa">Какао-пудра · +5 ₴</option>
+                  <option value="chocolate">Шоколадна крихта · +12 ₴</option>
+                  <option value="coconut">Кокосова стружка · +10 ₴</option>
+                  <option value="cookie">Крихта печива · +15 ₴</option>
+                  <option value="whipped">Збиті вершки · +20 ₴</option>
+                  <option value="marshmallow">Маршмелоу · +18 ₴</option>
+                </select></label
+              >
+            </div>
+            <p class="field-hint">
+              Вершки, печиво й маршмелоу теж займають частину об’єму. Пінка
+              потребує молока.
+            </p>
+          </fieldset>
+          <p class="form-error" data-builder-error role="alert"></p>
+          <div class="price-summary">
+            <div class="price-heading">
+              <span>Твій напій</span
+              ><output data-price aria-live="polite">—</output>
+            </div>
+            <dl data-price-lines></dl>
+            <p data-composition></p>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="button">Зберегти рецепт ♡</button
+            ><button type="reset" class="button secondary">Скинути</button>
+          </div>
+          <p class="fine-print">
+            Об’єм включає інгредієнти, пінку, об’ємні топінги та лід. Без молока
+            решта об’єму — вода. Це навчальний конструктор, не реальне
+            замовлення.
+          </p>
+          <p data-save-status role="status"></p>
+        </form>
+      </section>
+      <section class="wrap section saved-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ДОБРІ ІДЕЇ НЕ ГУБЛЯТЬСЯ</p>
+            <h2>Збережені рецепти</h2>
+          </div>
+        </div>
+        <div class="saved-grid" data-saved>
+          <p>Тут з’являться твої кавові формули.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">k.</span>кава<span class="brand-light"
+            >lab</span
+          ></a
+        >
+        <p>Твій ритм.<br />Твоя маленька кавова формула.</p>
+        <nav aria-label="Навігація в підвалі">
+          <a href="menu.html">Меню</a><a href="constructor.html">Конструктор</a
+          ><a href="about.html">Про кав’ярню</a
+          ><a href="contacts.html">Контакти</a
+          ><a href="finder.html">Підбір напою</a
+          ><a href="my-coffee.html">Моя кава</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 КаваLab</span
+        ><span
+          >Навчальний концепт кав’ярні. Ціни демонстраційні, реальні замовлення
+          не приймаються.</span
+        >
+      </div>
+    </footer>
+    <dialog id="notice">
+      <h2>Готово</h2>
+      <p data-notice></p>
+      <button class="button" data-close>Зрозуміло</button>
+    </dialog>
+  </body>
+</html>
