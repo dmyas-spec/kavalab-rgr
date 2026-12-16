@@ -1,0 +1,11 @@
+{
+  "name": "kavalab-rgr",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "start": "python -m http.server 8786 --directory dist"
+  },
+  "devDependencies": { "tailwindcss": "3.4.17" }
+}
